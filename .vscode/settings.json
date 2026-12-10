@@ -19,11 +19,14 @@
     "java.format.settings.profile": "OSU CSE",
     "java.project.sourcePaths": [
         "src",
-        "test"
+        "test",
+        "lib"
     ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "lib/**/*.jar"
+        "/Users/valenciasuvanujasiri/Downloads/CSE Software 2 Stuff/software-2-monorepo/Playlist-Project-/lib/components.jar",
+        "/Users/valenciasuvanujasiri/Downloads/hamcrest-core-1.3.jar",
+        "lib/junit-platform-console-standalone-6.1.3.jar"
     ],
     "java.saveActions.cleanup": true,
     "java.cleanup.actions": [
